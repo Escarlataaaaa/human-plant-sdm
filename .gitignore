@@ -223,4 +223,7 @@ __marimo__/
 .streamlit/secrets.toml
 
 # Local GeoPlant raw data
-/data/raw/geoplant/
+/data/raw/geoplant/*
+!/data/raw/geoplant/GLC24-PA-metadata-test.csv
+!/data/raw/geoplant/GLC24-PA-metadata-train.csv
+!/data/raw/geoplant/GLC24-PO-metadata-train.csv

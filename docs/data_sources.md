@@ -2,7 +2,7 @@
 
 ## GeoPlant / GeoLifeCLEF 2024
 
-Download the CSVs from the [official GeoLifeCLEF 2024 data release](https://www.imageclef.org/node/317). Store them in `data/raw/geoplant/` with the downloaded filenames. Git ignores this directory.
+Download the CSVs from the [official GeoLifeCLEF 2024 data release](https://www.imageclef.org/node/317). Store them in `data/raw/geoplant/` with the downloaded filenames. The three CSVs listed below use Git LFS. Run `git lfs pull` after cloning to download them.
 
 | Downloaded filename | Size (bytes) | Contents |
 | --- | ---: | --- |
